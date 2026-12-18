@@ -1,4 +1,6 @@
 spring:
+  config:
+    import: optional:classpath:ApiKey.env[.properties]
   application:
     name: journal
   data:
@@ -16,4 +18,4 @@ server:
 #for our use
 weather:
   api:
-    key: f7270c1b076b8c64bdeb75c279349710
+    key: ${WEATHER_API_KEY}

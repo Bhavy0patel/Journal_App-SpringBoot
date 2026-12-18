@@ -6,11 +6,11 @@ target/
 
 ### STS ###
 .apt_generated
+.springBeans
 .classpath
 .factorypath
 .project
 .settings
-.springBeans
 .sts4-cache
 
 ### IntelliJ IDEA ###
@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Coustom ###
+*.env
+*.log

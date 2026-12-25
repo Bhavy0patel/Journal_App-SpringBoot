@@ -1,5 +1,5 @@
 <configuration>
-
+<!--This file for creating files of printed logs each time application runs-->
     <appender name = "myConsoleAppender" class="ch.qos.logback.core.ConsoleAppender">
         <encoder>
             <pattern>
@@ -30,7 +30,7 @@
 
     <root level="INFO">
         <appender-ref ref="myConsoleAppender"/>
-        <!-- <appender-ref ref="myFileAppender"/> || currently no need of logs so we are stoping it now>
+        <!-- <appender-ref ref="myFileAppender"/> || currently no need of logs so we are stoping it now -->
     </root>
 
 </configuration>

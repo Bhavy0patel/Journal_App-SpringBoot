@@ -3,12 +3,25 @@ spring:
     import: optional:classpath:ApiKey.env[.properties]
   application:
     name: journal
+
   data:
     mongodb:
       host: localhost
       port: 27017
       database: journaldb
       auto-index-creation: true
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
 
 server:
   port: 8080
